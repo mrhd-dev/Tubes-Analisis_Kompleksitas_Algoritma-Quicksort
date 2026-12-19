@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <title>Sortir Penduduk — Quick Sort Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Quick Sort Penduduk">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4v16M4 7l3-3 3 3M17 20V4m-3 3 3-3 3 3"/></svg></span>
+        <span>Data Urut</span>
+      </a>
+      <span class="course-label">ANALISIS KOMPLEKSITAS <i></i> TOPIK 56</span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> QUICK SORT · KEPENDUDUKAN</p>
+        <h1>Bandingkan waktu pengurutan data penduduk.</h1>
+        <p class="hero-intro">Jalankan Quick Sort iteratif dan rekursif pada ukuran serta kondisi data yang sama.</p>
+      </div>
+      <div class="complexity-note">
+        <span class="complexity-label">KOMPLEKSITAS WAKTU</span>
+        <div><strong>O(n log n)</strong><span>rata-rata</span></div>
+        <div><strong>O(n²)</strong><span>kasus terburuk</span></div>
+      </div>
+    </section>
+
+    <main>
+      <section class="experiment-bar" aria-label="Pengaturan eksperimen">
+        <div class="experiment-heading">
+          <div><span class="section-kicker">EKSPERIMEN</span><span class="pin-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 3 5 5-4 1-4 4-1 5-2-2-4 4-2-2 4-4-2-2 5-1 4-4z"/></svg>TERPIN</span></div>
+          <p>Atur masukan</p>
+        </div>
+        <div class="field"><label for="version">Algoritma yang diuji</label><select id="version"><option value="both">Keduanya</option><option value="iterative">Iteratif · stack eksplisit</option><option value="recursive">Rekursif</option></select></div>
+        <div class="field"><label for="scenario">Kondisi data</label><select id="scenario"><option value="random">Acak</option><option value="sorted">Sudah terurut</option><option value="nearly">Hampir terurut</option><option value="equal">Semua nilai sama</option></select></div>
+        <div class="field size-field"><div class="field-head"><label for="size">Jumlah data</label><span class="hint" id="sizeHint">maks. 10.000</span></div><div class="range-row"><input class="range" id="sizeRange" type="range" min="10" max="10000" step="10" value="1000" aria-label="Ukuran input"><input class="number" id="size" type="number" min="10" max="10000" step="10" value="1000"></div></div>
+        <div class="actions">
+          <button class="primary" id="run">Ukur ukuran ini <span aria-hidden="true">→</span></button>
+          <button class="secondary" id="runSeries">Ukur 7 ukuran</button>
+        </div>
+        <div class="status" id="status" aria-live="polite"></div>
+      </section>
+
+      <section class="results" aria-label="Hasil perbandingan">
+        <div class="results-heading">
+          <div><p class="section-kicker">HASIL PENGUKURAN <span class="scenario-pill" id="scenarioPill">DATA DEMO</span></p><h2 id="summary">Jalankan eksperimen untuk melihat hasil.</h2></div>
+          <p class="measurement-note">Timer hanya menghitung proses pengurutan.</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric metric-iter"><span><i></i> QUICK SORT ITERATIF</span><strong id="iterMetric">—</strong><small>Stack eksplisit</small></div>
+          <div class="metric metric-rec"><span><i></i> QUICK SORT REKURSIF</span><strong id="recMetric">—</strong><small>Pemanggilan rekursif</small></div>
+          <div class="metric metric-count"><span>HASIL TERURUT</span><strong id="sortedMetric">—</strong><small>elemen · urut naik</small></div>
+        </div>
+
+        <div class="chart-heading"><div><h3>Waktu eksekusi</h3><p>Perubahan waktu untuk beberapa ukuran masukan</p></div><span class="chart-scale">SKALA LINEAR · X = JUMLAH DATA</span></div>
+        <div class="chart-box"><canvas id="chart" aria-label="Grafik waktu iteratif dan rekursif" role="img"></canvas></div>
+        <div class="chart-legend"><span><i class="swatch swatch-iter"></i>Iteratif</span><span><i class="swatch swatch-rec"></i>Rekursif</span></div>
+
+        <div class="table-heading"><div><h3>Rincian pengukuran</h3><p>Median 7 pengukuran · waktu per pengurutan · perbandingan dihitung terpisah</p></div><span class="table-complexity" id="complexitySummary">—</span></div>
+        <div class="table-wrap"><table><thead><tr><th>Algoritma</th><th class="num">Jumlah data</th><th class="num">Waktu</th><th class="num">Perbandingan</th><th class="num">Kompleksitas teori</th></tr></thead><tbody id="results"><tr><td colspan="5" class="empty">Hasil pengukuran akan tampil di sini.</td></tr></tbody></table></div>
+        <p class="complexity-note-inline">Dengan pivot terakhir, input naik unik punya C(n) = n(n + 3) / 2 − 2. Data seragam ditangani partisi 3 arah dalam O(n).</p>
+      </section>
+
+      <details class="dataset">
+        <summary><span><span class="section-kicker">DATA CONTOH</span><strong>Jumlah penduduk provinsi · 2024</strong></span><span class="details-toggle">LIHAT DATA <b>＋</b></span></summary>
+        <div class="dataset-content">
+          <div class="table-wrap"><table><thead><tr><th>Wilayah</th><th class="num">Tahun</th><th class="num">Jumlah penduduk (ribu jiwa)</th></tr></thead><tbody id="sampleRows"></tbody></table></div>
+          <div class="dataset-foot"><p>Cuplikan angka BPS. Benchmark 10–10.000 elemen menggunakan data sintetis untuk menguji berbagai ukuran dan kondisi.</p><a href="https://www.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/penduduk--laju-pertumbuhan-penduduk--distribusi-persentase-penduduk--kepadatan-penduduk--rasio-jenis-kelamin-penduduk-menurut-provinsi.html?year=2024" target="_blank" rel="noreferrer">Sumber BPS ↗</a></div>
+        </div>
+      </details>
+    </main>
+    <footer class="footer">Tugas Besar AKA <span>·</span> IF-49-01 <span>·</span> Quick Sort</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
