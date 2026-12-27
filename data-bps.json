@@ -1,0 +1,837 @@
+[
+ {
+  "wilayah": "Aceh",
+  "tahun": 1971,
+  "populasi": 2008595
+ },
+ {
+  "wilayah": "Aceh",
+  "tahun": 1980,
+  "populasi": 2611271
+ },
+ {
+  "wilayah": "Aceh",
+  "tahun": 1990,
+  "populasi": 3416156
+ },
+ {
+  "wilayah": "Aceh",
+  "tahun": 1995,
+  "populasi": 3847583
+ },
+ {
+  "wilayah": "Aceh",
+  "tahun": 2000,
+  "populasi": 3930905
+ },
+ {
+  "wilayah": "Aceh",
+  "tahun": 2010,
+  "populasi": 4494410
+ },
+ {
+  "wilayah": "Sumatera Utara",
+  "tahun": 1971,
+  "populasi": 6621831
+ },
+ {
+  "wilayah": "Sumatera Utara",
+  "tahun": 1980,
+  "populasi": 8360894
+ },
+ {
+  "wilayah": "Sumatera Utara",
+  "tahun": 1990,
+  "populasi": 10256027
+ },
+ {
+  "wilayah": "Sumatera Utara",
+  "tahun": 1995,
+  "populasi": 11114667
+ },
+ {
+  "wilayah": "Sumatera Utara",
+  "tahun": 2000,
+  "populasi": 11649655
+ },
+ {
+  "wilayah": "Sumatera Utara",
+  "tahun": 2010,
+  "populasi": 12982204
+ },
+ {
+  "wilayah": "Sumatera Barat",
+  "tahun": 1971,
+  "populasi": 2793196
+ },
+ {
+  "wilayah": "Sumatera Barat",
+  "tahun": 1980,
+  "populasi": 3406816
+ },
+ {
+  "wilayah": "Sumatera Barat",
+  "tahun": 1990,
+  "populasi": 4000207
+ },
+ {
+  "wilayah": "Sumatera Barat",
+  "tahun": 1995,
+  "populasi": 4323170
+ },
+ {
+  "wilayah": "Sumatera Barat",
+  "tahun": 2000,
+  "populasi": 4248931
+ },
+ {
+  "wilayah": "Sumatera Barat",
+  "tahun": 2010,
+  "populasi": 4846909
+ },
+ {
+  "wilayah": "Riau",
+  "tahun": 1971,
+  "populasi": 1641545
+ },
+ {
+  "wilayah": "Riau",
+  "tahun": 1980,
+  "populasi": 2168535
+ },
+ {
+  "wilayah": "Riau",
+  "tahun": 1990,
+  "populasi": 3303976
+ },
+ {
+  "wilayah": "Riau",
+  "tahun": 1995,
+  "populasi": 3900534
+ },
+ {
+  "wilayah": "Riau",
+  "tahun": 2000,
+  "populasi": 4957627
+ },
+ {
+  "wilayah": "Riau",
+  "tahun": 2010,
+  "populasi": 5538367
+ },
+ {
+  "wilayah": "Jambi",
+  "tahun": 1971,
+  "populasi": 1006084
+ },
+ {
+  "wilayah": "Jambi",
+  "tahun": 1980,
+  "populasi": 1445994
+ },
+ {
+  "wilayah": "Jambi",
+  "tahun": 1990,
+  "populasi": 2020568
+ },
+ {
+  "wilayah": "Jambi",
+  "tahun": 1995,
+  "populasi": 2369959
+ },
+ {
+  "wilayah": "Jambi",
+  "tahun": 2000,
+  "populasi": 2413846
+ },
+ {
+  "wilayah": "Jambi",
+  "tahun": 2010,
+  "populasi": 3092265
+ },
+ {
+  "wilayah": "Sumatera Selatan",
+  "tahun": 1971,
+  "populasi": 3440573
+ },
+ {
+  "wilayah": "Sumatera Selatan",
+  "tahun": 1980,
+  "populasi": 4629801
+ },
+ {
+  "wilayah": "Sumatera Selatan",
+  "tahun": 1990,
+  "populasi": 6313074
+ },
+ {
+  "wilayah": "Sumatera Selatan",
+  "tahun": 1995,
+  "populasi": 7207545
+ },
+ {
+  "wilayah": "Sumatera Selatan",
+  "tahun": 2000,
+  "populasi": 6899675
+ },
+ {
+  "wilayah": "Sumatera Selatan",
+  "tahun": 2010,
+  "populasi": 7450394
+ },
+ {
+  "wilayah": "Bengkulu",
+  "tahun": 1971,
+  "populasi": 519316
+ },
+ {
+  "wilayah": "Bengkulu",
+  "tahun": 1980,
+  "populasi": 768064
+ },
+ {
+  "wilayah": "Bengkulu",
+  "tahun": 1990,
+  "populasi": 1179122
+ },
+ {
+  "wilayah": "Bengkulu",
+  "tahun": 1995,
+  "populasi": 1409117
+ },
+ {
+  "wilayah": "Bengkulu",
+  "tahun": 2000,
+  "populasi": 1567432
+ },
+ {
+  "wilayah": "Bengkulu",
+  "tahun": 2010,
+  "populasi": 1715518
+ },
+ {
+  "wilayah": "Lampung",
+  "tahun": 1971,
+  "populasi": 2777008
+ },
+ {
+  "wilayah": "Lampung",
+  "tahun": 1980,
+  "populasi": 4624785
+ },
+ {
+  "wilayah": "Lampung",
+  "tahun": 1990,
+  "populasi": 6017573
+ },
+ {
+  "wilayah": "Lampung",
+  "tahun": 1995,
+  "populasi": 6657759
+ },
+ {
+  "wilayah": "Lampung",
+  "tahun": 2000,
+  "populasi": 6741439
+ },
+ {
+  "wilayah": "Lampung",
+  "tahun": 2010,
+  "populasi": 7608405
+ },
+ {
+  "wilayah": "Kepulauan Bangka Belitung",
+  "tahun": 2000,
+  "populasi": 900197
+ },
+ {
+  "wilayah": "Kepulauan Bangka Belitung",
+  "tahun": 2010,
+  "populasi": 1223296
+ },
+ {
+  "wilayah": "Kepulauan Riau",
+  "tahun": 2010,
+  "populasi": 1679163
+ },
+ {
+  "wilayah": "DKI Jakarta",
+  "tahun": 1971,
+  "populasi": 4579303
+ },
+ {
+  "wilayah": "DKI Jakarta",
+  "tahun": 1980,
+  "populasi": 6503449
+ },
+ {
+  "wilayah": "DKI Jakarta",
+  "tahun": 1990,
+  "populasi": 8259266
+ },
+ {
+  "wilayah": "DKI Jakarta",
+  "tahun": 1995,
+  "populasi": 9112652
+ },
+ {
+  "wilayah": "DKI Jakarta",
+  "tahun": 2000,
+  "populasi": 8389443
+ },
+ {
+  "wilayah": "DKI Jakarta",
+  "tahun": 2010,
+  "populasi": 9607787
+ },
+ {
+  "wilayah": "Jawa Barat",
+  "tahun": 1971,
+  "populasi": 21623529
+ },
+ {
+  "wilayah": "Jawa Barat",
+  "tahun": 1980,
+  "populasi": 27453525
+ },
+ {
+  "wilayah": "Jawa Barat",
+  "tahun": 1990,
+  "populasi": 35384352
+ },
+ {
+  "wilayah": "Jawa Barat",
+  "tahun": 1995,
+  "populasi": 39206787
+ },
+ {
+  "wilayah": "Jawa Barat",
+  "tahun": 2000,
+  "populasi": 35729537
+ },
+ {
+  "wilayah": "Jawa Barat",
+  "tahun": 2010,
+  "populasi": 43053732
+ },
+ {
+  "wilayah": "Jawa Tengah",
+  "tahun": 1971,
+  "populasi": 21877136
+ },
+ {
+  "wilayah": "Jawa Tengah",
+  "tahun": 1980,
+  "populasi": 25372889
+ },
+ {
+  "wilayah": "Jawa Tengah",
+  "tahun": 1990,
+  "populasi": 28520643
+ },
+ {
+  "wilayah": "Jawa Tengah",
+  "tahun": 1995,
+  "populasi": 29653266
+ },
+ {
+  "wilayah": "Jawa Tengah",
+  "tahun": 2000,
+  "populasi": 31228940
+ },
+ {
+  "wilayah": "Jawa Tengah",
+  "tahun": 2010,
+  "populasi": 32382657
+ },
+ {
+  "wilayah": "DI Yogyakarta",
+  "tahun": 1971,
+  "populasi": 2489360
+ },
+ {
+  "wilayah": "DI Yogyakarta",
+  "tahun": 1980,
+  "populasi": 2750813
+ },
+ {
+  "wilayah": "DI Yogyakarta",
+  "tahun": 1990,
+  "populasi": 2913054
+ },
+ {
+  "wilayah": "DI Yogyakarta",
+  "tahun": 1995,
+  "populasi": 2916779
+ },
+ {
+  "wilayah": "DI Yogyakarta",
+  "tahun": 2000,
+  "populasi": 3122268
+ },
+ {
+  "wilayah": "DI Yogyakarta",
+  "tahun": 2010,
+  "populasi": 3457491
+ },
+ {
+  "wilayah": "Jawa Timur",
+  "tahun": 1971,
+  "populasi": 25516999
+ },
+ {
+  "wilayah": "Jawa Timur",
+  "tahun": 1980,
+  "populasi": 29188852
+ },
+ {
+  "wilayah": "Jawa Timur",
+  "tahun": 1990,
+  "populasi": 32503991
+ },
+ {
+  "wilayah": "Jawa Timur",
+  "tahun": 1995,
+  "populasi": 33844002
+ },
+ {
+  "wilayah": "Jawa Timur",
+  "tahun": 2000,
+  "populasi": 34783640
+ },
+ {
+  "wilayah": "Jawa Timur",
+  "tahun": 2010,
+  "populasi": 37476757
+ },
+ {
+  "wilayah": "Banten",
+  "tahun": 2000,
+  "populasi": 8098780
+ },
+ {
+  "wilayah": "Banten",
+  "tahun": 2010,
+  "populasi": 10632166
+ },
+ {
+  "wilayah": "Bali",
+  "tahun": 1971,
+  "populasi": 2120322
+ },
+ {
+  "wilayah": "Bali",
+  "tahun": 1980,
+  "populasi": 2469930
+ },
+ {
+  "wilayah": "Bali",
+  "tahun": 1990,
+  "populasi": 2777811
+ },
+ {
+  "wilayah": "Bali",
+  "tahun": 1995,
+  "populasi": 2895649
+ },
+ {
+  "wilayah": "Bali",
+  "tahun": 2000,
+  "populasi": 3151162
+ },
+ {
+  "wilayah": "Bali",
+  "tahun": 2010,
+  "populasi": 3890757
+ },
+ {
+  "wilayah": "Nusa Tenggara Barat",
+  "tahun": 1971,
+  "populasi": 2203465
+ },
+ {
+  "wilayah": "Nusa Tenggara Barat",
+  "tahun": 1980,
+  "populasi": 2724664
+ },
+ {
+  "wilayah": "Nusa Tenggara Barat",
+  "tahun": 1990,
+  "populasi": 3369649
+ },
+ {
+  "wilayah": "Nusa Tenggara Barat",
+  "tahun": 1995,
+  "populasi": 3645713
+ },
+ {
+  "wilayah": "Nusa Tenggara Barat",
+  "tahun": 2000,
+  "populasi": 4009261
+ },
+ {
+  "wilayah": "Nusa Tenggara Barat",
+  "tahun": 2010,
+  "populasi": 4500212
+ },
+ {
+  "wilayah": "Nusa Tenggara Timur",
+  "tahun": 1971,
+  "populasi": 2295287
+ },
+ {
+  "wilayah": "Nusa Tenggara Timur",
+  "tahun": 1980,
+  "populasi": 2737166
+ },
+ {
+  "wilayah": "Nusa Tenggara Timur",
+  "tahun": 1990,
+  "populasi": 3268644
+ },
+ {
+  "wilayah": "Nusa Tenggara Timur",
+  "tahun": 1995,
+  "populasi": 3577472
+ },
+ {
+  "wilayah": "Nusa Tenggara Timur",
+  "tahun": 2000,
+  "populasi": 3952279
+ },
+ {
+  "wilayah": "Nusa Tenggara Timur",
+  "tahun": 2010,
+  "populasi": 4683827
+ },
+ {
+  "wilayah": "Kalimantan Barat",
+  "tahun": 1971,
+  "populasi": 2019936
+ },
+ {
+  "wilayah": "Kalimantan Barat",
+  "tahun": 1980,
+  "populasi": 2486068
+ },
+ {
+  "wilayah": "Kalimantan Barat",
+  "tahun": 1990,
+  "populasi": 3229153
+ },
+ {
+  "wilayah": "Kalimantan Barat",
+  "tahun": 1995,
+  "populasi": 3635730
+ },
+ {
+  "wilayah": "Kalimantan Barat",
+  "tahun": 2000,
+  "populasi": 4034198
+ },
+ {
+  "wilayah": "Kalimantan Barat",
+  "tahun": 2010,
+  "populasi": 4395983
+ },
+ {
+  "wilayah": "Kalimantan Tengah",
+  "tahun": 1971,
+  "populasi": 701936
+ },
+ {
+  "wilayah": "Kalimantan Tengah",
+  "tahun": 1980,
+  "populasi": 954353
+ },
+ {
+  "wilayah": "Kalimantan Tengah",
+  "tahun": 1990,
+  "populasi": 1396486
+ },
+ {
+  "wilayah": "Kalimantan Tengah",
+  "tahun": 1995,
+  "populasi": 1627453
+ },
+ {
+  "wilayah": "Kalimantan Tengah",
+  "tahun": 2000,
+  "populasi": 1857000
+ },
+ {
+  "wilayah": "Kalimantan Tengah",
+  "tahun": 2010,
+  "populasi": 2212089
+ },
+ {
+  "wilayah": "Kalimantan Selatan",
+  "tahun": 1971,
+  "populasi": 1699105
+ },
+ {
+  "wilayah": "Kalimantan Selatan",
+  "tahun": 1980,
+  "populasi": 2064649
+ },
+ {
+  "wilayah": "Kalimantan Selatan",
+  "tahun": 1990,
+  "populasi": 2597572
+ },
+ {
+  "wilayah": "Kalimantan Selatan",
+  "tahun": 1995,
+  "populasi": 2893477
+ },
+ {
+  "wilayah": "Kalimantan Selatan",
+  "tahun": 2000,
+  "populasi": 2985240
+ },
+ {
+  "wilayah": "Kalimantan Selatan",
+  "tahun": 2010,
+  "populasi": 3626616
+ },
+ {
+  "wilayah": "Kalimantan Timur",
+  "tahun": 1971,
+  "populasi": 733797
+ },
+ {
+  "wilayah": "Kalimantan Timur",
+  "tahun": 1980,
+  "populasi": 1218016
+ },
+ {
+  "wilayah": "Kalimantan Timur",
+  "tahun": 1990,
+  "populasi": 1876663
+ },
+ {
+  "wilayah": "Kalimantan Timur",
+  "tahun": 1995,
+  "populasi": 2314183
+ },
+ {
+  "wilayah": "Kalimantan Timur",
+  "tahun": 2000,
+  "populasi": 2455120
+ },
+ {
+  "wilayah": "Kalimantan Timur",
+  "tahun": 2010,
+  "populasi": 3553143
+ },
+ {
+  "wilayah": "Sulawesi Utara",
+  "tahun": 1971,
+  "populasi": 1718543
+ },
+ {
+  "wilayah": "Sulawesi Utara",
+  "tahun": 1980,
+  "populasi": 2115384
+ },
+ {
+  "wilayah": "Sulawesi Utara",
+  "tahun": 1990,
+  "populasi": 2478119
+ },
+ {
+  "wilayah": "Sulawesi Utara",
+  "tahun": 1995,
+  "populasi": 2649093
+ },
+ {
+  "wilayah": "Sulawesi Utara",
+  "tahun": 2000,
+  "populasi": 2012098
+ },
+ {
+  "wilayah": "Sulawesi Utara",
+  "tahun": 2010,
+  "populasi": 2270596
+ },
+ {
+  "wilayah": "Sulawesi Tengah",
+  "tahun": 1971,
+  "populasi": 913662
+ },
+ {
+  "wilayah": "Sulawesi Tengah",
+  "tahun": 1980,
+  "populasi": 1289635
+ },
+ {
+  "wilayah": "Sulawesi Tengah",
+  "tahun": 1990,
+  "populasi": 1711327
+ },
+ {
+  "wilayah": "Sulawesi Tengah",
+  "tahun": 1995,
+  "populasi": 1938071
+ },
+ {
+  "wilayah": "Sulawesi Tengah",
+  "tahun": 2000,
+  "populasi": 2218435
+ },
+ {
+  "wilayah": "Sulawesi Tengah",
+  "tahun": 2010,
+  "populasi": 2635009
+ },
+ {
+  "wilayah": "Sulawesi Selatan",
+  "tahun": 1971,
+  "populasi": 5180576
+ },
+ {
+  "wilayah": "Sulawesi Selatan",
+  "tahun": 1980,
+  "populasi": 6062212
+ },
+ {
+  "wilayah": "Sulawesi Selatan",
+  "tahun": 1990,
+  "populasi": 6981646
+ },
+ {
+  "wilayah": "Sulawesi Selatan",
+  "tahun": 1995,
+  "populasi": 7558368
+ },
+ {
+  "wilayah": "Sulawesi Selatan",
+  "tahun": 2000,
+  "populasi": 8059627
+ },
+ {
+  "wilayah": "Sulawesi Selatan",
+  "tahun": 2010,
+  "populasi": 8034776
+ },
+ {
+  "wilayah": "Sulawesi Tenggara",
+  "tahun": 1971,
+  "populasi": 714120
+ },
+ {
+  "wilayah": "Sulawesi Tenggara",
+  "tahun": 1980,
+  "populasi": 942302
+ },
+ {
+  "wilayah": "Sulawesi Tenggara",
+  "tahun": 1990,
+  "populasi": 1349619
+ },
+ {
+  "wilayah": "Sulawesi Tenggara",
+  "tahun": 1995,
+  "populasi": 1586917
+ },
+ {
+  "wilayah": "Sulawesi Tenggara",
+  "tahun": 2000,
+  "populasi": 1821284
+ },
+ {
+  "wilayah": "Sulawesi Tenggara",
+  "tahun": 2010,
+  "populasi": 2232586
+ },
+ {
+  "wilayah": "Gorontalo",
+  "tahun": 2000,
+  "populasi": 835044
+ },
+ {
+  "wilayah": "Gorontalo",
+  "tahun": 2010,
+  "populasi": 1040164
+ },
+ {
+  "wilayah": "Sulawesi Barat",
+  "tahun": 2010,
+  "populasi": 1158651
+ },
+ {
+  "wilayah": "Maluku",
+  "tahun": 1971,
+  "populasi": 1089565
+ },
+ {
+  "wilayah": "Maluku",
+  "tahun": 1980,
+  "populasi": 1411006
+ },
+ {
+  "wilayah": "Maluku",
+  "tahun": 1990,
+  "populasi": 1857790
+ },
+ {
+  "wilayah": "Maluku",
+  "tahun": 1995,
+  "populasi": 2086516
+ },
+ {
+  "wilayah": "Maluku",
+  "tahun": 2000,
+  "populasi": 1205539
+ },
+ {
+  "wilayah": "Maluku",
+  "tahun": 2010,
+  "populasi": 1533506
+ },
+ {
+  "wilayah": "Maluku Utara",
+  "tahun": 2000,
+  "populasi": 785059
+ },
+ {
+  "wilayah": "Maluku Utara",
+  "tahun": 2010,
+  "populasi": 1038087
+ },
+ {
+  "wilayah": "Papua Barat",
+  "tahun": 2010,
+  "populasi": 760422
+ },
+ {
+  "wilayah": "Papua",
+  "tahun": 1971,
+  "populasi": 923440
+ },
+ {
+  "wilayah": "Papua",
+  "tahun": 1980,
+  "populasi": 1173875
+ },
+ {
+  "wilayah": "Papua",
+  "tahun": 1990,
+  "populasi": 1648708
+ },
+ {
+  "wilayah": "Papua",
+  "tahun": 1995,
+  "populasi": 1942627
+ },
+ {
+  "wilayah": "Papua",
+  "tahun": 2000,
+  "populasi": 2220934
+ },
+ {
+  "wilayah": "Papua",
+  "tahun": 2010,
+  "populasi": 2833381
+ }
+]

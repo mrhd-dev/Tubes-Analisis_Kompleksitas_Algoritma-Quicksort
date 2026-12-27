@@ -68,15 +68,16 @@
       </section>
 
       <details class="dataset">
-        <summary><span><span class="section-kicker">DATA CONTOH</span><strong>Jumlah penduduk provinsi · 2024</strong></span><span class="details-toggle">LIHAT DATA <b>＋</b></span></summary>
+        <summary><span><span class="section-kicker">DATA CONTOH</span><strong>Jumlah penduduk per provinsi · sensus 1971–2010</strong></span><span class="details-toggle">LIHAT DATA <b>＋</b></span></summary>
         <div class="dataset-content">
-          <div class="table-wrap"><table><thead><tr><th>Wilayah</th><th class="num">Tahun</th><th class="num">Jumlah penduduk (ribu jiwa)</th></tr></thead><tbody id="sampleRows"></tbody></table></div>
-          <div class="dataset-foot"><p>Cuplikan angka BPS. Benchmark 10–10.000 elemen menggunakan data sintetis untuk menguji berbagai ukuran dan kondisi.</p><a href="https://www.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMw%3D%3D/penduduk--laju-pertumbuhan-penduduk--distribusi-persentase-penduduk--kepadatan-penduduk--rasio-jenis-kelamin-penduduk-menurut-provinsi.html?year=2024" target="_blank" rel="noreferrer">Sumber BPS ↗</a></div>
+          <div class="table-wrap" style="max-height:360px;overflow:auto"><table><thead><tr><th>Wilayah</th><th class="num">Tahun</th><th class="num">Jumlah penduduk (jiwa)</th></tr></thead><tbody id="sampleRows"></tbody></table></div>
+          <div class="dataset-foot"><p>Seluruh 167 record data asli BPS (33 provinsi × tahun sensus/SUPAS; sel "-" untuk provinsi yang belum terbentuk dibuang). Untuk n ≤ 167, pengujian memakai n record asli. Untuk n &gt; 167, seluruh data asli dipakai lalu ditambah record hasil augmentasi: record asli dipilih acak dan populasinya dikalikan faktor acak 0,8–1,2. Jumlah data asli dan augmentasi ditampilkan pada setiap hasil.</p><a href="https://www.bps.go.id/en/statistics-table/1/MTI2NyMx/total-population-results-of-population-census--sp--and-inter-census-population-survey--supas--by-province--1971---2015.html" target="_blank" rel="noreferrer">Sumber BPS ↗</a></div>
         </div>
       </details>
     </main>
     <footer class="footer">Tugas Besar AKA <span>·</span> IF-49-01 <span>·</span> Quick Sort</footer>
   </div>
+  <script src="data-bps.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
