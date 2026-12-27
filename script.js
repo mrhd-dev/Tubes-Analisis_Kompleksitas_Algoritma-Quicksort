@@ -1,10 +1,6 @@
 "use strict";
-const sampleData = [
-  {wilayah:"Sumatera Utara",tahun:2024,populasi:15588500},
-  {wilayah:"DI Yogyakarta",tahun:2024,populasi:3759500},
-  {wilayah:"Jawa Timur",tahun:2024,populasi:41814500},
-  {wilayah:"Jawa Barat",tahun:2024,populasi:50345200}
-];
+// Data penduduk BPS (167 record: 33 provinsi x tahun sensus/SUPAS 1971-2010) dimuat dari data-bps.js
+// sebagai `bpsData` = [{wilayah, tahun, populasi}, ...]. File itu harus dimuat sebelum script ini.
 const $ = (id) => document.getElementById(id);
 const fmt = new Intl.NumberFormat("id-ID");
 let history = [];
@@ -63,11 +59,29 @@ function makeInput(n, scenario) {
     seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
     return seed / 4294967296;
   };
-  const rows = Array.from({length:n}, (_, i) => ({
-    wilayah: `Wilayah ${String(i + 1).padStart(5, "0")}`,
-    tahun: 2024 + Math.floor(rand() * 6),
-    populasi: Math.floor(100000 + rand() * 50000000)
-  }));
+  const shuffle = (arr) => {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(rand() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  };
+  // 1) Data asli BPS dulu, urutannya diacak agar tidak mengikuti urutan tabel.
+  //    Jika n <= jumlah data asli, cukup ambil n record asli (tanpa pengulangan).
+  const rows = shuffle(bpsData.map(d => ({...d, asli: true}))).slice(0, n);
+  // 2) Jika n lebih besar, tambahkan record hasil augmentasi: ambil record asli secara acak,
+  //    lalu kalikan populasinya dengan faktor acak 0,8-1,2 supaya nilainya bervariasi
+  //    (bukan duplikat persis). Wilayah dan tahun tetap dari record asal.
+  while (rows.length < n) {
+    const base = bpsData[Math.floor(rand() * bpsData.length)];
+    rows.push({
+      wilayah: base.wilayah,
+      tahun: base.tahun,
+      populasi: Math.round(base.populasi * (0.8 + rand() * 0.4)),
+      asli: false
+    });
+  }
+  shuffle(rows);
   if (scenario === "sorted" || scenario === "nearly") {
     rows.sort((a, b) => a.populasi - b.populasi);
     if (scenario === "nearly") {
@@ -123,7 +137,7 @@ function scenarioComplexity(scenario) {
 }
 
 function renderSample() {
-  $("sampleRows").innerHTML = sampleData.map(d => `<tr><td>${d.wilayah}</td><td class="num">${d.tahun}</td><td class="num">${fmt.format(d.populasi / 1000)}</td></tr>`).join("");
+  $("sampleRows").innerHTML = bpsData.map(d => `<tr><td>${d.wilayah}</td><td class="num">${d.tahun}</td><td class="num">${fmt.format(d.populasi)}</td></tr>`).join("");
 }
 
 function renderRows(result) {
@@ -215,7 +229,8 @@ function runOne(n, scenario) {
   if (iter) checks.push(quickSortIterative(source.map(row => ({...row})), "populasi"));
   if (rec) checks.push(quickSortRecursive(source.map(row => ({...row})), "populasi"));
   const valid = checks.every(sorted => sorted.every((row, i) => i === 0 || sorted[i - 1].populasi <= row.populasi));
-  return {n, iter, rec, scenario, valid};
+  const asli = source.filter(row => row.asli).length;
+  return {n, iter, rec, scenario, valid, asli};
 }
 
 function showResult(result) {
@@ -223,7 +238,7 @@ function showResult(result) {
   $("iterMetric").textContent = result.iter ? result.iter.time.toFixed(4) + " ms" : "—";
   $("recMetric").textContent = result.rec ? result.rec.time.toFixed(4) + " ms" : "—";
   $("sortedMetric").textContent = result.valid ? fmt.format(result.n) : "Gagal";
-  $("summary").textContent = `${fmt.format(result.n)} elemen · data ${scenarioLabel(result.scenario)} · hasil urut naik`;
+  $("summary").textContent = `${fmt.format(result.n)} elemen (${fmt.format(result.asli)} data asli BPS + ${fmt.format(result.n - result.asli)} augmentasi) · data ${scenarioLabel(result.scenario)} · hasil urut naik`;
   $("scenarioPill").textContent = scenarioLabel(result.scenario).toUpperCase();
   drawChart();
 }
